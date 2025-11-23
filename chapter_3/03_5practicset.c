@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    int a, b, c, d;
+
+    // Taking input from the user
+    printf("Enter four numbers:\n");
+    scanf("%d %d %d %d", &a, &b, &c, &d);
+
+    // Assume a is the greatest
+    int greatest = a;
+
+    if (b > greatest)
+        greatest = b;
+    if (c > greatest)
+        greatest = c;
+    if (d > greatest)
+        greatest = d;
+
+    // Display the result
+    printf("The greatest number is: %d\n", greatest);
+
+    return 0;
+}
